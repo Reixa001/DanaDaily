@@ -1,0 +1,14 @@
+
+# Rahasia dan konfigurasi lokal
+.streamlit/secrets.toml
+
+# Python virtual environment
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Database lokal
+*.db
